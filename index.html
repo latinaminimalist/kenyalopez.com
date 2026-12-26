@@ -1123,7 +1123,7 @@ body.lm footer.fm .cp{letter-spacing:normal}body.lm{--line:#262626}
 #v-contact .cpn .nf.done{border-color:transparent}
 /* Dec 20: My story closed = 5 tall thin strips grouped in the center (Kenya: "the strip look"), none open */
 @media(min-width:761px){
-#v-home section.band>.wrap:has(.acc)>h2{margin-left:var(--so,0px);transition:margin-left 1s cubic-bezier(.6,.1,.2,1)}
+#v-home section.band>.wrap:has(.acc)>h2{width:fit-content;transform:translateX(var(--so,0px));transition:transform 1s cubic-bezier(.6,.1,.2,1);will-change:transform}
 #v-home .acc:not(:has(.ac.on)){justify-content:center}
 #v-home .acc:not(:has(.ac.on)) .ac{flex:0 0 var(--sw,160px)!important}
 #v-home .acc:not(:has(.ac.on)) .ac .vt{opacity:1!important}
